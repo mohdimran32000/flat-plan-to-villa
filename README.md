@@ -4,7 +4,7 @@ A flat floor plan you can step into: https://mohdimran32000.github.io/flat-plan-
 
 ![The villa](preview.jpg)
 
-Tap a room on the plan. The camera drops to eye level, the room appears as a pencil drawing, then the real materials spread through it. Tap the floor to walk, drag to look, or use W A S D. "Walk me through" shows the main rooms by itself. "Evening" switches the lamps on. Works best on a laptop or PC.
+Tap a room on the plan. The camera drops to eye level, the room appears as a pencil drawing, then the real materials spread through it. Tap the floor to walk, drag to look, or use W A S D. "Walk me through" shows the main rooms by itself. The light button goes from afternoon to sunset to evening. Works best on a laptop or PC.
 
 It is a personal experiment. I built it by directing AI coding agents (Claude Code).
 
